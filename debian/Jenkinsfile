@@ -3,7 +3,8 @@
 // Current version of this Pipeline https://github.com/VitexSoftware/BuildImages/blob/main/Test/Jenkinsfile-parael
 
 String[] distributions = ['debian:bookworm', 'debian:trixie',  'ubuntu:noble',
-            'debian:forky',]
+            'debian:forky',
+            'ubuntu:resolute',]
 
 // 'ubuntu:jammy',  pbuilder-satisfydepends-dummy : Depends: python3-pytest-aiohttp which is a virtual package and is not provided by any available package
 
